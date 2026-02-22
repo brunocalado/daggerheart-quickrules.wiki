@@ -1,9 +1,10 @@
 # How to Configure the AI Rules Assistant (Free Tier)
 
-This module allows you to ask rule questions directly in the chat using the `/h` command (e.g., `/h how does armor work?`). To enable this, you need a free API Key from Google.
+This module allows the **Game Master** to ask rule questions directly within the Quick Rules window. By typing a question into the search bar and clicking the AI button, you can get answers based on the Daggerheart text.
 
 ### ⚠️ IMPORTANT DISCLAIMERS
 *   **Your Responsibility:** You are solely responsible for your Google account and any settings you configure. While Google currently offers a generous free tier for personal use, it is your responsibility to ensure you do not enable paid billing unless you intend to. The creators of this module are not responsible for any charges incurred on your Google account.
+*   **GM Exclusive:** Due to the limitations of the free API quota, this feature is restricted to the **Game Master only**. It cannot be shared with players.
 *   **Quota Limits:** To answer your questions accurately, the module sends the **entire** Daggerheart text to the AI every time you ask a question. This is a "large request."
     *   **What this means:** The free tier has limits on how much text can be processed per minute and per day. Because the requests are large, you might only be able to ask a few questions in a short period before you have to wait a minute or two.
     *   **Best Use:** This feature is designed for occasional rule checks during a game, not for long, continuous conversations.
@@ -29,7 +30,9 @@ This module allows you to ask rule questions directly in the chat using the `/h`
     *   *Tip: The "Lite" or "Flash" models are faster and usually have higher limits for the free tier.*
 8.  Click **Save Changes**.
 
-### Step 3: Test It
-1.  Go to the chat tab in Foundry.
-2.  Type: `/h what happens when I die?`
-3.  The AI should think for a moment and then reply with the rules based on the Daggerheart text.
+### Step 3: How to Use
+1.  Open the **Quick Rules** window (Shift + D).
+2.  If you configured the API key correctly, you will see a new **AI Button** next to the search bar.
+3.  Type your question into the **Search Bar** (e.g., "What happens when I die?").
+4.  Click the **AI Button**.
+5.  The AI will process your request and display the answer.
